@@ -23,7 +23,7 @@ My recent work covers fintech, logistics, marketplaces and consumer apps. I also
 | Area | Stack |
 |---|---|
 | **Languages** | TypeScript, JavaScript, Python, PHP, SQL |
-| **Frontend** | React, Next.js, Vue, Redux, Zustand, Tailwind CSS |
+| **Frontend** | React, Next.js, Redux, Zustand, Tailwind CSS |
 | **Mobile** | React Native, Expo |
 | **Backend** | Node.js, Express.js, REST APIs, Redis, BullMQ, Socket.io |
 | **Data** | PostgreSQL, MongoDB, MySQL, Supabase, Prisma, TypeORM |
