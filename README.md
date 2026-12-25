@@ -1,46 +1,66 @@
 <div align="center">
 
-# Hi 👋, I'm Emmanuel (E M S T A C K)
+# Emmanuel Chinecherem Nwafor
 
-### Full-Stack Software Engineer building scalable systems, immersive interfaces & automated workflows
+**Full-Stack, Mobile & AI Automation Engineer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-chinecherem-767739284/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://eco-studio-fullstack.vercel.app)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:echinecherem729@gmail.com)
+Enugu, Nigeria · Open to remote full-time and contract roles
+
+[Portfolio](https://www.emstack.online) · [LinkedIn](https://www.linkedin.com/in/emmanuel-chinecherem-767739284/) · [Email](mailto:echinecherem729@gmail.com)
 
 </div>
 
 ---
 
-### 🚀 About Me
+## Profile
 
-* 💻 Full-stack engineer specialized in building robust web, mobile, and backend architectures.
-* ⚡ Merging performant frontends (**React, Next.js, Three.js, GSAP**) with scalable backends (**Node.js, Express, .NET C#**).
-* 🤖 Designing intelligent AI automation pipelines and automated QA testing workflows.
+Full-stack engineer with 3+ years of hands-on experience since 2023. I build web and mobile products from the database schema to the user interface, and I care most about the parts that fail in production: payments, real-time state, concurrency and bad input.
 
----
+My recent work covers fintech, logistics, marketplaces and consumer apps. I also build AI automation workflows, including voice agents and LLM pipelines with validation and retries.
 
-### 🛠️ E M S T A C K
+## Technical Focus
 
-* **Frontend & Mobile:** React, Next.js, React Native, TypeScript, Tailwind CSS, GSAP, Three.js
-* **Backend & Systems:** Node.js, Express.js, .NET (C#), REST APIs
-* **Databases & DevOps:** MongoDB, PostgreSQL, MySQL, Docker, Git, CI/CD
-* **AI & Automation:** Zapier, n8n, Automated QA Pipelines (Jest, RTL)
+| Area | Stack |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Python, PHP, SQL |
+| **Frontend** | React, Next.js, Vue, Redux, Zustand, Tailwind CSS |
+| **Mobile** | React Native, Expo |
+| **Backend** | Node.js, Express.js, REST APIs, Redis, BullMQ, Socket.io |
+| **Data** | PostgreSQL, MongoDB, MySQL, Supabase, Prisma, TypeORM |
+| **AI & Automation** | n8n, Zapier, Make.com, Google Gemini, Claude, Grok, Retell AI, LiveKit |
+| **Delivery** | Docker, Git, Jest |
 
----
+## Selected Work
 
-### 📦 Selected Projects
+### GoEatOne: Food Delivery Platform
+Engineered three mobile apps (customer, restaurant/partner and courier/rider) and the backend behind them.
+- Real-time order and dispatch sync with Socket.io and Firebase Cloud Messaging
+- Node.js microservices with Redis distributed locks; carts separated by vendor at checkout
+- In-app wallet, live delivery tracking and in-app voice calling between customers and riders
 
-* **FleetPulse:** High-throughput logistics & telemetry management backend built with **.NET C#** and **MongoDB**.
-* **Wholesale Naija:** Enterprise e-commerce admin architecture with dynamic multi-level inventory state management.
-* **Foremade:** Multi-gateway payment commerce engine built with **React**, **Node.js**, and **Firebase**.
+`React Native` `Expo` `Node.js` `Redis` `MongoDB` `Socket.io`
+[Website](https://goeatone.com) · [Google Play](https://play.google.com/store/apps/details?id=com.emmanuelnwafor.goeat)
 
----
+### Foremade: B2B & P2P E-commerce Platform
+Worked with a team of developers to build and ship a multi-vendor marketplace.
+- Web platform and in-app digital wallet with escrow protection
+- Multi-vendor checkout and automated deployment pipelines
 
-### 📬 Connect With Me
+`Next.js` `React` `Node.js` `Express` `MongoDB`
+[Google Play](https://play.google.com/store/apps/details?id=com.krisbethel.foremadeapp)
 
-* 📧 Email: **echinecherem729@gmail.com**
-* 💼 LinkedIn: [Emmanuel Chinecherem](https://www.linkedin.com/in/emmanuel-chinecherem-767739284/)
-* 🌐 Portfolio: [eco-studio-fullstack.vercel.app](https://eco-studio-fullstack.vercel.app)
+### Victhon: Service Marketplace
+Providers publish their skills and users hire them, with payments held in escrow until the job is confirmed.
+- Mobile app, backend and in-app wallet
+- PostgreSQL row locks and idempotency keys so escrow releases and refunds cannot run twice
+- Real-time chat and BullMQ queues for payouts, dispute holds and timeout refunds
 
----
+`React Native` `Expo` `Node.js` `PostgreSQL` `TypeORM` `BullMQ` `Redis`
+
+## Engineering Notes
+
+I write about the problems behind the projects, including concurrency in escrow systems, real-time sync and AI workflow reliability, on my [portfolio](https://www.emstack.online/blog).
+
+## Contact
+
+Email [echinecherem729@gmail.com](mailto:echinecherem729@gmail.com) or reach me on [LinkedIn](https://www.linkedin.com/in/emmanuel-chinecherem-767739284/).
